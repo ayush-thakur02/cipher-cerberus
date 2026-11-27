@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT */
-#ifndef AESCRYPT_TEST_H
-#define AESCRYPT_TEST_H
+#ifndef CIPHER_CERBERUS_TEST_H
+#define CIPHER_CERBERUS_TEST_H
 
 #include <stdio.h>
 #include <string.h>
@@ -31,4 +31,4 @@
         failures += test_status != 0;                                         \
     } while (0)
 
-#endif /* AESCRYPT_TEST_H */
+#endif /* CIPHER_CERBERUS_TEST_H */

@@ -1,4 +1,4 @@
-# aescrypt design notes
+# cipher-cerberus design notes
 
 ## 1. AES state
 

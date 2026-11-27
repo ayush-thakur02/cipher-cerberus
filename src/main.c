@@ -13,13 +13,13 @@
 static void usage(void)
 {
     (void)printf(
-        "aescrypt - educational AES-GCM\n"
+        "cipher-cerberus - educational AES-GCM\n"
         "\n"
         "USAGE:\n"
-        "  aescrypt encrypt --key HEX --iv HEX [--aad HEX] --in HEX\n"
-        "  aescrypt decrypt --key HEX --iv HEX [--aad HEX] --in HEX --tag HEX\n"
-        "  aescrypt bench [--iterations N]\n"
-        "  aescrypt help\n"
+        "  cipher-cerberus encrypt --key HEX --iv HEX [--aad HEX] --in HEX\n"
+        "  cipher-cerberus decrypt --key HEX --iv HEX [--aad HEX] --in HEX --tag HEX\n"
+        "  cipher-cerberus bench [--iterations N]\n"
+        "  cipher-cerberus help\n"
         "\n"
         "Key lengths: 16, 24, or 32 bytes (AES-128/192/256).\n"
         "This tool is educational and is not hardened against side channels.\n");

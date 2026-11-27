@@ -1,4 +1,4 @@
-# aescrypt safety notes
+# cipher-cerberus safety notes
 
 ## Do not use this for real data
 

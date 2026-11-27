@@ -15,9 +15,9 @@ MAIN_OBJ := $(BUILD_DIR)/main.o
 TEST_SRC := $(wildcard tests/*.c)
 TEST_OBJ := $(patsubst tests/%.c,$(BUILD_DIR)/tests/%.o,$(TEST_SRC))
 BENCH_OBJ := $(BUILD_DIR)/bench.o
-TARGET := $(BIN_DIR)/aescrypt
-TEST_BIN := $(BIN_DIR)/test_aescrypt
-BENCH_BIN := $(BIN_DIR)/bench_aescrypt
+TARGET := $(BIN_DIR)/cipher-cerberus
+TEST_BIN := $(BIN_DIR)/test_cipher-cerberus
+BENCH_BIN := $(BIN_DIR)/bench_cipher-cerberus
 
 .PHONY: all test bench asan ubsan valgrind clean
 

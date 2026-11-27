@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT */
-#ifndef AESCRYPT_AES_H
-#define AESCRYPT_AES_H
+#ifndef CIPHER_CERBERUS_AES_H
+#define CIPHER_CERBERUS_AES_H
 
 #include <stddef.h>
 #include <stdint.h>
@@ -25,4 +25,4 @@ void aesni_encrypt_block(const uint8_t round_keys[AES_MAX_ROUND_KEYS],
 int aes_encrypt_block_hw(const AesContext *context, const uint8_t input[16],
                          uint8_t output[16]);
 
-#endif /* AESCRYPT_AES_H */
+#endif /* CIPHER_CERBERUS_AES_H */

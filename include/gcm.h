@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT */
-#ifndef AESCRYPT_GCM_H
-#define AESCRYPT_GCM_H
+#ifndef CIPHER_CERBERUS_GCM_H
+#define CIPHER_CERBERUS_GCM_H
 
 #include <stddef.h>
 #include <stdint.h>
@@ -16,4 +16,4 @@ int gcm_decrypt(const uint8_t *key, size_t key_bits, const uint8_t *iv,
                 const uint8_t *ciphertext, size_t length, uint8_t *plaintext,
                 const uint8_t tag[GCM_TAG_SIZE]);
 
-#endif /* AESCRYPT_GCM_H */
+#endif /* CIPHER_CERBERUS_GCM_H */

@@ -1,4 +1,4 @@
-# aescrypt
+# cipher-cerberus
 
 Educational AES-128/192/256 and AES-GCM implemented from scratch in C11, with a
 software block cipher, an optional AES-NI encryption path, hex utilities, known-answer
@@ -53,22 +53,22 @@ Analysis targets: `make asan`, `make ubsan`, `make valgrind`.
 ### Docker
 
 ```bash
-docker build -t aescrypt .
-docker run --rm aescrypt help
+docker build -t cipher-cerberus .
+docker run --rm cipher-cerberus help
 ```
 
 ## Usage
 
 ```bash
 # Encrypt a message (key, IV, AAD, and message are hex)
-bin/aescrypt encrypt \
+bin/cipher-cerberus encrypt \
   --key 000102030405060708090a0b0c0d0e0f \
   --iv 000000000000000000000000 \
   --aad feedface \
   --in 00112233445566778899aabbccddeeff
 
 # Decrypt with the emitted tag
-bin/aescrypt decrypt \
+bin/cipher-cerberus decrypt \
   --key 000102030405060708090a0b0c0d0e0f \
   --iv 000000000000000000000000 \
   --aad feedface \
@@ -76,7 +76,7 @@ bin/aescrypt decrypt \
   --tag TAG_HEX
 
 # Benchmark AES blocks and 1 KiB GCM messages
-bin/aescrypt bench --iterations 100000
+bin/cipher-cerberus bench --iterations 100000
 ```
 
 Example output is **illustrative** and was not produced by running the code:
